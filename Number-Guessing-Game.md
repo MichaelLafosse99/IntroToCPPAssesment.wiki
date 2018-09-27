@@ -19,4 +19,4 @@ Intro To Cpp
 
 ## I.3 Output Information
 
--**Name:**
+- **Name:**
