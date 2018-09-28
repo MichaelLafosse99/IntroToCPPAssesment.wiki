@@ -18,3 +18,7 @@ Intro To Cpp
 - **N/A**
 
 ## I.3 Output Information
+
+- What is displayed is the heroes, their health, the damage they take, who wins and who is defeated, which team wins, and some fancy organization.
+
+## I.4 User Interface Information
