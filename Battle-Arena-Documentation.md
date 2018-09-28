@@ -11,3 +11,10 @@ Intro To Cpp
 1. Description of Problem
     - **Name:** Battle Arena
     - **Problem Statement:** Make a game or simulation that consists of two teams fighting each other.
+    - **Problem Specification:** There are to be turns, where the teams fight each other every turn. Once a turn finishes, after they have taken damage, they are to be sorted by remaining health in their arrays. The game or simulation continues until all members within a  team are dead, which results in a win for the team still living.
+
+## I.2 Input Information
+
+- **N/A**
+
+## I.3 Output Information
