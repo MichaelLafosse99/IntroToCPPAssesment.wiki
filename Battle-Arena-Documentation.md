@@ -31,4 +31,6 @@ Intro To Cpp
 
 1. System Architecture Description
 
-2. Information About The Objects
+!![Image](Charts.png "icon")
+
+1. Information About The Objects
