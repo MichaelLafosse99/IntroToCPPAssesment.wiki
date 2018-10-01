@@ -25,8 +25,12 @@ Intro To Cpp
 
 - The user's only sort of interaction, is when they have to press enter to continue on with the program.
 
+![Alt Text]
+<https://media.giphy.com/media/X8aWlx5Hi86ZMQfixo/giphy.gif>
 
 ## II Design Documentation
 
 1. System Architecture Description
+
+
 2. Information About The Objects
