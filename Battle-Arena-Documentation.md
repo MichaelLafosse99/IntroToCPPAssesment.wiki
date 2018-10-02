@@ -25,7 +25,7 @@ Intro To Cpp
 
 - The user's only sort of interaction, is when they have to press enter to continue on with the program.
 
-![alt text](https://media.giphy.com/media/X8aWlx5Hi86ZMQfixo/giphy.gif)
+![alt text](https://mikesprograms.files.wordpress.com/2018/10/battlearena.gif)
 
 ## II Design Documentation
 
@@ -40,7 +40,7 @@ Intro To Cpp
   - Description: This class contains all of the contents that makes up each hero or "fighter".
   - Base Class: N/A
 - Class Attributes
-  - Name: mHealth;
+  - Name: mHealth
     - Description: A variable that is the health of a hero.
     - Type: int
     - Range of Acceptable Values: Any integer value.
@@ -49,6 +49,46 @@ Intro To Cpp
     - Type: int
     - Range of Acceptable Values: Any integer value (1-100 for rand()).
   - Name: const char* mName
-    - Description:
-    - Type: cosnt
-    - Range of Acceptable Values:
+    - Description: This is the name of the hero.
+    - Type: const char*
+    - Range of Acceptable Values: Any character values.
+  - Name: const char* mNameAttack
+    - Description: This is the name of the hero's attack, depending on their power.
+    - Type: const char*
+    - Range of Acceptable Values: Any character values.
+- Class Operations
+  - Prototype: void Fight(Hero&)
+    - Description: The fight function takes two heroes, and makes them fight by calling the take damage function.
+    - Preconditions: There are two heroes that exists before the fight function is called.
+    - Postconditions: The take damage function is called, having each hero's health decrement.
+    - Visibility: Public
+  - Prototype: bool IsAlive();
+    - Description: The is alive function returns the health of the hero if their health is greater than zero.
+    - Preconditions: The hero's health has the be defined.
+    - Postconditions: When the battle function is called, the is alive function is used as if statements and in a while loop, to say if both heroes are alive, make them fight, when someone dies, display the winner.
+    - Visibility: Public
+  - Prototype: void TakeDamage(int amountD)
+    - Description: the health is decremented by the amount of damage done to the hero, when the take damage function is called.
+    - Preconditions: The fight and battle functions are called.
+    - Postconditions: The hero's health is decremented by the value of the attack, or damage.
+    - Visibility: Public
+  - Prototype: ChangeHeroName(const char* name)
+    - Description: This function changes the mName, or hero's name, to the name given from the main.
+    - Preconditions: An instance of a new hero is made.
+    - Postconditions: When the function is called in the main, a new name is assigned to mName.
+    - Visibility: Public
+  - Prototype: Hero()
+    - Description: A default constructor
+    - Preconditions: An instance of a new hero is made.
+    - Postconditions: The hero's health is set to one hundred, mAttack is assigned the value of a new char[255], mName is also assigned the value of a new char[255], and the ChangeAttackName function is called, which changes the name of the hero's attack based on the damaged outputted.
+    - Visibility: Public
+  - Prototype: Hero(const char* name)
+    - Description: A constructor that takes in an argument of type const char*.
+    - Preconditions: An instance of a new hero is made.
+    - Postconditions: The hero's health is set to one hundred, mAttack is assigned the value of a new char[255], mName is assigned the value of name, and the ChangeAttackName function is called, which changes the name of the hero's attack based on the damaged outputted.
+    - Visibility: Public
+  - Prototype: void ChangeAttackName()
+    - Description: This function changes the attack name depending on the value of the damage, or mAttack.
+    - Preconditions: 
+    - Postconditions:
+    - Visibility: Public
