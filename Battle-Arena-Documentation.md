@@ -105,6 +105,11 @@ Intro To Cpp
   - **Visibility:**  Public
 - **Prototype:** void PrintAttack()
   - **Description:** This function prints out the name of the current attack.
-  - **Preconditions:** 
-  - **Postconditions:** 
+  - **Preconditions:** The function ChangeAttackName is called, assigning mNameAttack.
+  - **Postconditions:** PrintAttack() is called in the fight function, displaying the name of the attack.
+  - **Visibility:**  Public
+- **Prototype:** void PrintDamage()
+  - **Description:** This function prints out the value of the hero's attack.
+  - **Preconditions:** The function ChangeAttackName is called, assigning mNameAttack.
+  - **Postconditions:** PrintAttack() is called in the fight function, displaying the name of the attack.
   - **Visibility:**  Public
