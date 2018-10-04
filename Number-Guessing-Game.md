@@ -19,4 +19,8 @@ Intro To Cpp
 
 ## I.3 Output Information
 
-- **Name:**
+- The computer displays the number that it guesses, the input the user give, and the outcome.
+
+## I.4 User Interface Information
+
+- In the console, the user can choose one of three options when prompted the number the computer guessed. The user can either input 1 for less than, 2 for greater than, or 3 for that is the correct guess.
