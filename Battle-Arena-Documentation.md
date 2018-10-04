@@ -52,7 +52,7 @@ Intro To Cpp
   - **Description:** A variable that is the power or attack of a hero.
   - **Type:** int
   - Range of Acceptable Values: Any integer value (1-100 for rand()).
-- Name: mName
+- **Name:** mName
   - **Description:** This is the name of the hero.
   - **Type:** const char*
   - **Range of Acceptable Values:** Any character values.
@@ -61,7 +61,7 @@ Intro To Cpp
   - **Type:** const char*
   - **Range of Acceptable Values:** Any character values.
 
-#### Class Operations
+### Class Operations
 
 - **Prototype:** void Fight(Hero&)
   - **Description:** The fight function takes two heroes, and makes them fight by calling the take damage function.
@@ -109,7 +109,70 @@ Intro To Cpp
   - **Postconditions:** PrintAttack() is called in the fight function, displaying the name of the attack.
   - **Visibility:**  Public
 - **Prototype:** void PrintDamage()
-  - **Description:** This function prints out the value of the hero's attack.
-  - **Preconditions:** The function ChangeAttackName is called, assigning mNameAttack.
-  - **Postconditions:** PrintAttack() is called in the fight function, displaying the name of the attack.
+  - **Description:** This function prints out the value of the hero's attack, it's used to access the mAttack variable that is under private.
+  - **Preconditions:** The functions ChangeAttackName() and PrintAttack() are called, giving an attack a value, a name, and displaying the name.
+  - **Postconditions:** PrintDamage() is called in the fight function, displaying the value of the attack.
   - **Visibility:**  Public
+- **Prototype:** void PrintCurrentHealth()
+  - **Description:** Displays the current value of the hero, who just took damage.
+  - **Preconditions:** In the fight function, the hero being attacked takes damage by calling on the TakeDamage() function.
+  - **Postconditions:** PrintCurrentHealth() is called at the end of the fight function, displaying the current health of the hero who just took damage.
+  - **Visibility:**  Public
+- **Prototype:** void GetHealth();
+  - **Description:** The function just returns the health of a hero.
+  - **Preconditions:** A hero exists and either stays at one value for health, or it's decremented due to the fighting function.
+  - **Postconditions:** The function OrganizeHeroes() calls on the GetHealth() function so it can sort the heroes in order of greatest to least in terms of health.
+  - **Visibility:**  Public
+- **Prototype:** void DisplayTeams()
+  - **Description:** This function only displays the heroes and which team they are assigned to, all of it is predefined.
+  - **Preconditions:** N/A
+  - **Postconditions:** It is called in the fight and battle functions.
+  - **Visibility:**  Public
+- **Prototype:** void operator < (cosnt Hero& otherHero)
+  - **Description:** This operator returns the current hero's health if it's less than the opposing hero's health.
+  - **Preconditions:** Two hero's exist and have values for their health.
+  - **Postconditions:** N/A
+  - **Visibility:**  Public
+
+- **_Name:_** Stack
+  - **Description:** This class imitates a stack, and it contains the heroes for either team.
+  - **Base Class:** N/A
+
+- **Name:** mData[6]
+  - **Description:** This is an array that stores the heroes, each index is a different hero.
+  - **Type:** Hero
+  - **Range of Acceptable Values:** Any assigned hero.
+- **Name:** mCount
+  - **Description:** A variable that is used to locate specific spots in the array.
+  - **Type:** int
+  - Range of Acceptable Values: Any integer value from 0 to 6.
+- **Name:** numHeroes
+  - **Description:** This is the number of heroes that are alive.
+  - **Type:** int
+  - **Range of Acceptable Values:** Any integer value that is between 0 and 6.
+
+- **Prototype:** Stack()
+  - **Description:** It is a default construction that accesses mCount and numHeroes, and assigns them values of 0.
+  - **Preconditions:** N/A
+  - **Postconditions:** A new stack is created and mCount and numHeroes is assigned the value of 0
+  - **Visibility:** Public
+- **Prototype:** Top()
+  - **Description:** This function represents the hero that is on top of the stack.
+  - **Preconditions:** A stack is created with mCount assigned a value.
+  - **Postconditions:** Top is called when the stack is made, returning mData with the size of mCount - 1.
+  - **Visibility:** Public
+- **Prototype:** Pop()
+  - **Description:** If a hero dies, the Pop() function decrements mCount. Getting rid of the top player, which is sorted from greatest to least, so the top player has the least amount of health, when looking at it from the perspective of a stack.
+  - **Preconditions:** A stack is created with mCount assigned a value.
+  - **Postconditions:** When Pop() executes, the size of mData decrements, popping of the top.
+  - **Visibility:** Public
+- **Prototype:** Push(Hero*)
+  - **Description:** This function uses a pointer to push a new hero onto the stack if it is not full.
+  - **Preconditions:** Both a stack and a new hero are created.
+  - **Postconditions:** When a new hero is created, the Push() function is called, checking if the stack is full, if not, it pushes that hero onto the designated stack.
+  - **Visibility:** Public
+- **Prototype:** IsEmpty()
+  - **Description:** This function returns (mCount == 0) if true.
+  - **Preconditions:** A stack is created, heroes are created
+  - **Postconditions:** 
+  - **Visibility:** Public
