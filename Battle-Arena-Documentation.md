@@ -8,7 +8,7 @@ Intro To Cpp
 
 ## I.1 Requirements Documentation
 
-1. Description of Problem
+1. **Description of Problem**
 
 - **Name:** Battle Arena
 - **Problem Statement:** Make a game or simulation that consists of two teams fighting each other. The teams represent two separate stacks that have the same material in each of them.
@@ -26,15 +26,15 @@ Intro To Cpp
 
 - The user's only sort of interaction, is when they have to press enter to continue on with the program.
 
-![alt text](https://mikesprograms.files.wordpress.com/2018/10/battlearena.gif)
+![alt text](https://media.giphy.com/media/QKTVnOjReVvMDNdInI/giphy.gif)
 
 ## II Design Documentation
 
-1. System Architecture Description
+1. **System Architecture Description:**
 
 ![Images](https://mikesprograms.files.wordpress.com/2018/10/charts.png)
 
-1. Information About The Objects
+1. **Information About The Objects**
 
 ### Class Information
 
@@ -227,9 +227,9 @@ Intro To Cpp
   - **Postconditions:** When fight or battle is called, the function diplays the teams to the console.
   - **Visibility:** Public
 
-### III. Implementation Documentation
+## III. Implementation Documentation
 
-#### Hero.h
+### Hero.h
 
 ```cpp
 #pragma once
